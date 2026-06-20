@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background Circle (Optional, remove if you want a transparent background) -->
+  <circle cx="50" cy="50" r="48" fill="#F0F9F4" />
+
+  <g transform="translate(0, 5)">
+    <!-- Main Stem and Dirt Base -->
+    <path d="M50,80 C50,65 52,50 46,35 C45,32 43,30 43,28" stroke="#2D6A4F" stroke-width="4" stroke-linecap="round" fill="none" />
+    <path d="M35,80 C45,78 55,78 65,80" stroke="#403D39" stroke-width="3" stroke-linecap="round" fill="none" />
+
+    <!-- Left Leaf (Darker Green) -->
+    <path d="M46,35 C30,32 22,45 25,58 C28,62 38,60 47,48 Z" fill="#2D6A4F" />
+    <!-- Left Leaf Highlight -->
+    <path d="M46,35 C35,34 30,42 32,50 C38,46 43,42 46,35 Z" fill="#40916C" opacity="0.4" />
+
+    <!-- Right Leaf (Lighter Green) -->
+    <path d="M48,32 C62,18 78,25 75,42 C72,48 58,52 48,38 Z" fill="#52B788" />
+    <!-- Right Leaf Highlight -->
+    <path d="M48,32 C58,22 68,26 68,35 C60,37 53,37 48,32 Z" fill="#74C69D" opacity="0.4" />
+
+    <!-- Small Bud / New Growth -->
+    <path d="M43,28 C42,23 45,20 47,20 C49,20 48,25 45,29 Z" fill="#74C69D" />
+  </g>
+</svg>
